@@ -154,14 +154,14 @@
         <!-- Round Complete State -->
         <div class="complete-card is-hidden" id="practiceCompleteState">
           <div class="complete-score-hero">
-            <span class="grade-badge" id="completeGradeBadge">Hoàn thành • 0.25 đ/câu</span>
+            <span class="grade-badge" id="completeGradeBadge">Hoàn thành • 0.17 đ/câu</span>
             <div class="complete-score-big">
               <strong id="completeScoreVal">0.00</strong>
               <span>/ 10 điểm</span>
             </div>
           </div>
           <h2>Kết quả lượt luyện tập</h2>
-          <p class="complete-sub" id="practiceCompleteSub">Mỗi lượt gồm 40 câu tương đương 10 điểm (0.25 điểm/câu đúng).</p>
+          <p class="complete-sub" id="practiceCompleteSub">Mỗi lượt gồm 60 câu tương đương 10 điểm (~0.17 điểm/câu đúng).</p>
 
           <div class="complete-metrics">
             <div class="metric-box metric-box--accent">
@@ -170,7 +170,7 @@
             </div>
             <div class="metric-box metric-box--correct">
               <span class="metric-label">Đúng / Tổng</span>
-              <strong class="metric-val" id="completeCorrect">0 / 40</strong>
+              <strong class="metric-val" id="completeCorrect">0 / 60</strong>
             </div>
             <div class="metric-box metric-box--wrong">
               <span class="metric-label">Trả lời sai</span>
@@ -191,7 +191,7 @@
                 <line x1="15" y1="15" x2="21" y2="21"></line>
                 <line x1="4" y1="4" x2="9" y2="9"></line>
               </svg>
-              <span id="practiceRestartLabel">Làm lượt 40 câu mới</span>
+              <span id="practiceRestartLabel">Làm lượt 60 câu mới</span>
             </button>
             <button type="button" class="btn btn-secondary is-hidden" id="btnPracticeReviewRoundWrong">Ôn lại các câu sai trong lượt này</button>
             <button type="button" class="btn btn-ghost" id="btnPracticeBackToQuestions">Quay lại lượt đang làm</button>
@@ -202,24 +202,24 @@
         <div class="practice-stage" id="practiceActiveStage">
           <div class="stage-topbar">
             <div class="stage-progress-info">
-              <span class="progress-counter" id="practiceCounter">Câu 1 / 40</span>
+              <span class="progress-counter" id="practiceCounter">Câu 1 / 60</span>
               <span class="round-tally">
                 <span class="tally-ok" id="practiceRoundCorrect" title="Số câu đúng trong lượt này">✓ 0</span>
                 <span class="tally-bad" id="practiceRoundWrong" title="Số câu sai trong lượt này">✗ 0</span>
               </span>
-              <span class="round-score-pill" id="practiceRoundScore" title="Điểm quy đổi thang 10 (0.25 điểm / câu đúng)">Điểm: 0.00 / 10</span>
+              <span class="round-score-pill" id="practiceRoundScore" title="Điểm quy đổi thang 10 (~0.17 điểm / câu đúng)">Điểm: 0.00 / 10</span>
             </div>
             <div class="stage-actions">
               <button type="button" class="btn btn-secondary btn-sm" id="btnPracticeFinish" title="Kết thúc lượt hiện tại và tính điểm thang 10 theo số câu đã làm đúng">
                 <span>Chấm điểm</span>
               </button>
-              <button type="button" class="btn btn-ghost btn-sm" id="btnPracticeReshuffle" title="Rút ngẫu nhiên lượt 40 câu mới">
+              <button type="button" class="btn btn-ghost btn-sm" id="btnPracticeReshuffle" title="Rút ngẫu nhiên lượt 60 câu mới">
                 <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polyline points="23 4 23 10 17 10"></polyline>
                   <polyline points="1 20 1 14 7 14"></polyline>
                   <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
                 </svg>
-                <span>Đổi 40 câu mới</span>
+                <span>Đổi 60 câu mới</span>
               </button>
             </div>
           </div>
@@ -301,8 +301,8 @@
           <div class="setup-card">
             <div class="setup-header">
               <div>
-                <h2>Thi thử 40 câu (10 điểm)</h2>
-                <p class="setup-desc">Rút ngẫu nhiên 40 câu và đảo đáp án A/B/C/D, tính điểm theo số câu đúng (0.25 điểm/câu).</p>
+                <h2>Thi thử 60 câu (10 điểm)</h2>
+                <p class="setup-desc">Rút ngẫu nhiên 60 câu và đảo đáp án A/B/C/D, tính điểm theo thang 10 (~0.17 điểm/câu).</p>
               </div>
               <div class="setup-source-pill" id="examSourcePill">
                 <!-- Active source & count -->
@@ -313,8 +313,8 @@
               <label class="setup-label">Thời gian làm bài</label>
               <div class="choice-grid" id="examTimeChoices" role="radiogroup" aria-label="Chọn thời gian làm bài">
                 <button type="button" class="choice-pill" data-exam-time="15">15 phút</button>
-                <button type="button" class="choice-pill is-selected" data-exam-time="30">30 phút</button>
-                <button type="button" class="choice-pill" data-exam-time="45">45 phút</button>
+                <button type="button" class="choice-pill" data-exam-time="30">30 phút</button>
+                <button type="button" class="choice-pill is-selected" data-exam-time="45">45 phút</button>
                 <button type="button" class="choice-pill" data-exam-time="0">Không giới hạn</button>
               </div>
             </div>
@@ -348,7 +348,7 @@
           <div class="exam-topbar">
             <div class="exam-topbar-left">
               <span class="exam-source-tag" id="examActiveSource">Tất cả</span>
-              <span class="exam-answered-counter" id="examAnsweredCounter">Đã làm: 0 / 40</span>
+              <span class="exam-answered-counter" id="examAnsweredCounter">Đã làm: 0 / 60</span>
             </div>
 
             <div class="exam-timer" id="examTimerBadge" aria-live="off">
@@ -356,7 +356,7 @@
                 <circle cx="12" cy="12" r="10"></circle>
                 <polyline points="12 6 12 12 16 14"></polyline>
               </svg>
-              <span id="examTimerDisplay">30:00</span>
+              <span id="examTimerDisplay">45:00</span>
             </div>
 
             <div class="exam-topbar-right">
@@ -410,7 +410,7 @@
                   </svg>
                   <span>Câu trước</span>
                 </button>
-                <span class="deck-remaining-hint" id="examProgressText">Câu 1 / 40</span>
+                <span class="deck-remaining-hint" id="examProgressText">Câu 1 / 60</span>
                 <button type="button" class="btn btn-primary" id="btnExamNext">
                   <span id="examNextLabel">Câu tiếp theo</span>
                   <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

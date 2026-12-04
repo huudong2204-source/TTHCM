@@ -2,7 +2,7 @@
   'use strict';
 
   var STORAGE_KEY = 'vlu_tthcm_hk261_state_v1';
-  var PRACTICE_ROUND_SIZE = 40;
+  var PRACTICE_ROUND_SIZE = 60;
   var MAX_SCORE = 10;
   var BANK_PAGE_SIZE = 40;
   var MAX_EXAM_HISTORY = 25;
@@ -311,8 +311,9 @@
         bankSubMode: 'flashcard',
         showBankAnswers: true,
         flashcardShowOptions: false,
-        examCount: '40',
-        examTime: 30
+        examCount: '60',
+        examTime: 45,
+        examConfigVersion: 2
       }
     };
   }
@@ -362,8 +363,11 @@
         }
         if (typeof ps.showBankAnswers === 'boolean') s.settings.showBankAnswers = ps.showBankAnswers;
         if (typeof ps.flashcardShowOptions === 'boolean') s.settings.flashcardShowOptions = ps.flashcardShowOptions;
-        s.settings.examCount = '40';
-        if (typeof ps.examTime === 'number' && !isNaN(ps.examTime)) s.settings.examTime = ps.examTime;
+        s.settings.examCount = '60';
+        s.settings.examConfigVersion = 2;
+        if (ps.examConfigVersion === 2 && typeof ps.examTime === 'number' && !isNaN(ps.examTime)) {
+          s.settings.examTime = ps.examTime;
+        }
       }
       return s;
     } catch (e) {
@@ -408,8 +412,8 @@
     answers: new Map(), // examIdx -> displayKey
     flags: new Set(), // examIdx
     currentIdx: 0,
-    timeLimitSec: 1800,
-    remainingSec: 1800,
+    timeLimitSec: 2700,
+    remainingSec: 2700,
     elapsedSec: 0,
     startedAt: 0,
     timerId: null,
@@ -683,7 +687,7 @@
 
     // Update compact header subtitle
     var total = allQuestions.length;
-    dom.appSubtitle.textContent = total + ' câu hỏi • 40 câu / lượt (10 điểm)';
+    dom.appSubtitle.textContent = total + ' câu hỏi • 60 câu / lượt (10 điểm)';
   }
 
   function getChapterLabel(chapterId) {
